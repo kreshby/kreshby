@@ -27,9 +27,9 @@ I focus on explicit engineering contracts, testable changes, independent verific
 
 | Product | Status |
 | --- | --- |
-| **[RELOPOL](https://relopol.pl)** — Multilingual platform built with Next.js, TypeScript and Cloudflare Workers. | Live |
-| **[RELOPOL Chrome extension](https://chromewebstore.google.com/detail/relopol-pobyt-w-polsce/gmnplclejgellpncohimfolpejfpgfdm)** — Free residence-document tracking tool. | Live |
-| **Android-first mobile apps** — React Native and on-device ML. | In development |
+| **[RELOPOL](https://relopol.pl)**: Multilingual platform built with Next.js, TypeScript and Cloudflare Workers. | Live |
+| **[RELOPOL Chrome extension](https://chromewebstore.google.com/detail/relopol-pobyt-w-polsce/gmnplclejgellpncohimfolpejfpgfdm)**: Free residence-document tracking tool. | Live |
+| **Android-first mobile apps**: React Native and on-device ML. | In development |
 
 *The source repositories for these products are private.*
 
