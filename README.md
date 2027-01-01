@@ -1,16 +1,32 @@
-## Hi there 👋
+# Vladimir Kukresh
 
-<!--
-**kreshby/kreshby** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Software Engineer | Full-Stack & Applied AI**
 
-Here are some ideas to get you started:
+I build web applications, AI-enabled workflows and mobile products, with 6+ years of commercial software engineering experience, primarily in frontend, including work on an e-commerce platform serving over 1 million users.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Portfolio](https://404.kukresh.dev) · [LinkedIn](https://www.linkedin.com/in/kreshpl/)
+
+## Selected writing
+
+I focus on explicit engineering contracts, testable changes, independent verification and honest reporting of limitations.
+
+- [Your AI Coding Agent Doesn't Need Another Prompt. It Needs an Engineering Contract.](https://www.linkedin.com/pulse/your-ai-coding-agent-doesnt-need-another-prompt-needs-kukresh-fd19f)
+- [Applying Anthropic’s Agent Architecture to a Real Production Codebase](https://www.linkedin.com/pulse/applying-anthropics-agent-architecture-real-codebase-vladimir-kukresh-6cbhf)
+- [Launching Relopol.pl: From MVP Architecture to a Production Web Product](https://www.linkedin.com/pulse/launching-relopolpl-from-mvp-architecture-production-web-kukresh-6fskf)
+- [Critical RCE Vulnerability in React Server Components (CVSS 10.0)](https://dev.to/kreshby/critical-rce-vulnerability-in-react-server-components-cvss-100-2pak)
+
+## What I build
+
+- [RELOPOL](https://relopol.pl): a live multilingual platform built with Next.js, TypeScript and Cloudflare Workers.
+- [RELOPOL Chrome extension](https://chromewebstore.google.com/detail/relopol-pobyt-w-polsce/gmnplclejgellpncohimfolpejfpgfdm): a free residence-document tracking tool.
+- Android-first mobile applications using React Native and on-device ML, currently in development.
+
+The source repositories for these products are private.
+
+## Selected public projects
+
+- [cloudfide-test-agent](https://github.com/kreshby/cloudfide-test-agent): GitHub PR test-generation prototype using Qwen, independent patch verification and documented failure handling. [Architecture, engineering decisions and verification evidence (SOLUTION.md)](https://github.com/kreshby/cloudfide-test-agent/blob/main/SOLUTION.md).
+- [Activity Weather Ranker](https://github.com/kreshby/activity-weather-ranker): React, TypeScript, Node.js and GraphQL, with backend-owned scoring and tested domain logic.
+- [Doodle Chat UI](https://github.com/kreshby/doodle-chat-ui): React and TypeScript chat client with resilient data synchronization and accessibility.
+
+Based in Poland. Open to Full-Stack, Applied AI, Forward Deployed Engineering and Senior Frontend opportunities.
