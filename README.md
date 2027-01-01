@@ -25,7 +25,7 @@ The source repositories for these products are private.
 
 ## Selected public projects
 
-- [cloudfide-test-agent](https://github.com/kreshby/cloudfide-test-agent): GitHub PR test-generation prototype using Qwen, independent patch verification and documented failure handling. [Architecture, engineering decisions and verification evidence (SOLUTION.md)](https://github.com/kreshby/cloudfide-test-agent/blob/main/SOLUTION.md).
+- [github-pr-test-agent](https://github.com/kreshby/github-pr-test-agent): GitHub PR test-generation prototype using Qwen, independent patch verification and documented failure handling. [Architecture, engineering decisions and verification evidence (SOLUTION.md)](https://github.com/kreshby/github-pr-test-agent/blob/main/SOLUTION.md).
 - [Activity Weather Ranker](https://github.com/kreshby/activity-weather-ranker): React, TypeScript, Node.js and GraphQL, with backend-owned scoring and tested domain logic.
 - [Doodle Chat UI](https://github.com/kreshby/doodle-chat-ui): React and TypeScript chat client with resilient data synchronization and accessibility.
 
